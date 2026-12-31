@@ -2,9 +2,7 @@
 
 Notebooks for the IB2AD0 Data Science & Generative AI module at Warwick Business School (2026-27).
 
-The notebooks in the `Week_` folders are the module materials, run with their outputs saved. The exercises in 2.01, 2.02, 2.03, 2.04, 4.01 (Decision Trees), 5.02 and 6.02 have worked solutions, and 6.03 and 7.01 have short corrections. These additions were drafted with Claude (AI assistance) and are labelled in each notebook.
-
-7.01 (needs a Kaggle API key) and 8.01 (needs Hugging Face downloads) have not been run yet. Data files come from my.wbs and are not included.
+The notebooks in the `Week_` folders are starter copies of the module materials, with outputs cleared. They are being worked through and saved back here.
 
 ## Contents
 
